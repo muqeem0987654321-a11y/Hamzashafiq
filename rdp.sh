@@ -37,7 +37,7 @@ services:
       USERNAME: "MASTER"
       PASSWORD: "admin@123"
       RAM_SIZE: "7G"
-      CPU_CORES: "4"
+      CPU_CORES: "2"
     devices:
       - /dev/kvm
       - /dev/net/tun
